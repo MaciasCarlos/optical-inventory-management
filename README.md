@@ -13,56 +13,56 @@ All products, vendors, prices, and transactions included in this project are fic
 <h2>Project Features</h2>
 
 1. INVENTORY DASHBOARD</b>
--Total frame inventory</b>
--Total inventory value</b>
--Low-stock product identification</b>
--Defective merchandise tracking</b>
--Open vendor returns</b>
--Outstanding vendor credits</b>
+-<b> Total frame inventory</b>
+-<b> Total inventory value</b>
+-<b> Low-stock product identification</b>
+-<b> Defective merchandise tracking</b>
+-<b> Open vendor returns</b>
+-<b> Outstanding vendor credits</b>
 
-2. FRAME INVENTORY MANAGEMENT</b>
--Product identification using SKU numbers</b>
--Brand and model tracking</b>
--Frame specifications and measurements</b>
--Inventory quantity tracking</b>
--Unit cost and inventory valuation</b>
--Automatic inventory status identification</b>
+2. <b>FRAME INVENTORY MANAGEMENT</b>
+-<b> Product identification using SKU numbers</b>
+-<b> Brand and model tracking</b>
+-<b> Frame specifications and measurements</b>
+-<b> Inventory quantity tracking</b>
+-<b> Unit cost and inventory valuation</b>
+-<b> Automatic inventory status identification</b>
 
-3. RECIEVING AND SHIPMENT VERIFICATION</b>
--Incoming shipment documentation</b>
--Expected versus received quantity comparisons</b>
--Automatic discrepancy calculations</b>
--Receiving status tracking</b>
+3. <b>RECIEVING AND SHIPMENT VERIFICATION</b>
+-<b> Incoming shipment documentation</b>
+-<b> Expected versus received quantity comparisons</b>
+-<b> Automatic discrepancy calculations</b>
+-<b> Receiving status tracking</b>
 
-4. DEFECTIVE MERCHANDISE TRACKING</b>
--Defect identification and documentation</b>
--Product and quantity tracking</b>
--Return eligibility records</b>
--Return status monitoring</b>
+4. <b>DEFECTIVE MERCHANDISE TRACKING</b>
+-<b> Defect identification and documentation</b>
+-<b> Product and quantity tracking</b>
+-<b> Return eligibility records</b>
+-<b> Return status monitoring</b>
 
-5. VENDOR RETURN MANAGEMENT</b>
--Return identification and documentation</b>
--Vendor authorization tracking</b>
--Shipment and tracking information</b>
--Return status monitoring</b>
+5. <b>VENDOR RETURN MANAGEMENT</b>
+-<b> Return identification and documentation</b>
+-<b> Vendor authorization tracking</b>
+-<b> Shipment and tracking information</b>
+-<b> Return status monitoring</b>
 
-6. VENDOR CREDIT RECONCILIATION</b>
--Expected vendor credit calculations</b>
--Actual credit documentation</b>
--Credit discrepancy calculations</b>
--Outstanding credit identification</b>
+6. <b>VENDOR CREDIT RECONCILIATION</b>
+-<b> Expected vendor credit calculations</b>
+-<b> Actual credit documentation</b>
+-<b> Credit discrepancy calculations</b>
+-<b> Outstanding credit identification</b>
 
 <h2>Excel Skills Demonstrated</h2>
 
--Excel Tables and structured references</b>
--SUM and COUNTIF functions</b>
--SUMIF and COUNTIFS functions</b>
--IF statements and conditional logic</b>
--Sorting and filtering</b>
--Currency and date formatting</b>
--Inventory calculations</b>
--Dashboard creation and chart visualization</b>
--Data organization and recordkeeping</b>
+-<b> Excel Tables and structured references</b>
+-<b> SUM and COUNTIF functions</b>
+-<b> SUMIF and COUNTIFS functions</b>
+-<b> IF statements and conditional logic</b>
+-<b> Sorting and filtering</b>
+-<b> Currency and date formatting</b>
+-<b> Inventory calculations</b>
+-<b> Dashboard creation and chart visualization</b>
+-<b> Data organization and recordkeeping</b>
 
 <h2>Workbook Structure</h2>
 
@@ -77,10 +77,10 @@ The Excel workbook contains six worksheets:</b>
 
 <h2>Technologies Used:</h2>
 
--Microsoft Excel</b>
--Excel formulas and functions</b>
--Excel Tables</b>
--Data visualization</b>
+-<b> Microsoft Excel</b>
+-<b> Excel formulas and functions</b>
+-<b> Excel Tables</b>
+-<b> Data visualization</b>
 
 
 <h2>Project Purpose:</h2>
