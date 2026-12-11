@@ -123,9 +123,6 @@ It demonstrates the application of spreadsheet tools to product data management,
 
 This is an educational portfolio project using fictional sample data. It is not affiliated with or representative of the actual inventory systems, procedures, vendors, or operations of any optical company.
 
-<h2>Screenshots:</h2>
-
-
  
  
 
