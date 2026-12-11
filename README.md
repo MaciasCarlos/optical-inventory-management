@@ -12,11 +12,6 @@ All products, vendors, prices, and transactions included in this project are fic
 
 <h2>Project Features</h2>
 
-Dashboard: <br/>
-  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
-  <br/>
-  <br/>
-
 1. INVENTORY DASHBOARD</br>
 - Total frame inventory</br>
 - Total inventory value</br>
@@ -25,8 +20,8 @@ Dashboard: <br/>
 - Open vendor returns</br>
 - Outstanding vendor credits</br>
 
- Frame Inventory: <br/>
-  ![Frame Inventory](https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885)
+Dashboard: <br/>
+  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
   <br/>
   <br/>
 
@@ -37,6 +32,11 @@ Dashboard: <br/>
 - Inventory quantity tracking</br>
 - Unit cost and inventory valuation</br>
 - Automatic inventory status identification</br>
+
+ Frame Inventory: <br/>
+  ![Frame Inventory](https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885)
+  <br/>
+  <br/>
 
 3. <b>RECIEVING AND SHIPMENT VERIFICATION</br>
 - Incoming shipment documentation</br>
