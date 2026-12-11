@@ -12,6 +12,11 @@ All products, vendors, prices, and transactions included in this project are fic
 
 <h2>Project Features</h2>
 
+Dashboard: <br/>
+  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
+  <br/>
+  <br/>
+
 1. INVENTORY DASHBOARD</br>
 - Total frame inventory</br>
 - Total inventory value</br>
@@ -19,6 +24,11 @@ All products, vendors, prices, and transactions included in this project are fic
 - Defective merchandise tracking</br>
 - Open vendor returns</br>
 - Outstanding vendor credits</br>
+
+ Frame Inventory: <br/>
+  ![Frame Inventory](https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885)
+  <br/>
+  <br/>
 
 2. <b>FRAME INVENTORY MANAGEMENT</b>
 - Product identification using SKU numbers</br>
@@ -95,14 +105,8 @@ This is an educational portfolio project using fictional sample data. It is not 
 
 <h2>Screenshots:</h2>
 
-Dashboard: <br/>
-  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
-  <br/>
-  <br/>
-  Frame Inventory: <br/>
-  ![Frame Inventory](https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885)
-  <br/>
-  <br/>
+
+ 
   Receiving Logs: <br/>
   ![Receiving Logs](https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd)
   <br/>
