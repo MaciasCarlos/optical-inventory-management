@@ -1,0 +1,92 @@
+Optical Inventory Management System
+
+An independent Microsoft Excel portfolio project demonstrating optical inventory tracking, shipment verification, defective merchandise documentation, vendor returns, and credit reconciliation.
+
+Project Overview
+
+This project simulates inventory operations within an optical distribution center. It was developed to practice inventory management concepts and demonstrate practical Microsoft Excel skills relevant to optical inventory operations.
+
+All products, vendors, prices, and transactions included in this project are fictional.
+
+PROJECT FEATURES:
+
+1. INVENTORY DASHBOARD
+-Total frame inventory.
+-Total inventory value.
+-Low-stock product identification.
+-Defective merchandise tracking.
+-Open vendor returns.
+-Outstanding vendor credits.
+
+2. FRAME INVENTORY MANAGEMENT
+-Product identification using SKU numbers.
+-Brand and model tracking.
+-Frame specifications and measurements.
+-Inventory quantity tracking.
+-Unit cost and inventory valuation.
+-Automatic inventory status identification.
+
+3. RECIEVING AND SHIPMENT VERIFICATION
+-Incoming shipment documentation.
+-Expected versus received quantity comparisons.
+-Automatic discrepancy calculations.
+-Receiving status tracking.
+
+4. DEFECTIVE MERCHANDISE TRACKING
+-Defect identification and documentation.
+-Product and quantity tracking.
+-Return eligibility records.
+-Return status monitoring.
+
+5. VENDOR RETURN MANAGEMENT
+-Return identification and documentation.
+-Vendor authorization tracking.
+-Shipment and tracking information.
+-Return status monitoring.
+
+6. VENDOR CREDIT RECONCILIATION
+-Expected vendor credit calculations.
+-Actual credit documentation.
+-Credit discrepancy calculations.
+-Outstanding credit identification.
+
+EXCEL SKILLS DEMONSTRATED:
+
+-Excel Tables and structured references.
+-SUM and COUNTIF functions.
+-SUMIF and COUNTIFS functions.
+-IF statements and conditional logic.
+-Sorting and filtering.
+-Currency and date formatting.
+-Inventory calculations.
+-Dashboard creation and chart visualization.
+-Data organization and recordkeeping.
+
+WORKBOOK STRUCTURE
+
+The Excel workbook contains six worksheets:
+
+1. Dashboard
+2. Frame Inventory
+3. Receiving Log
+4. Defective Frames
+5. Vendor Returns
+6. Credit Reconciliation
+
+TECHNOLOGIES USED:
+
+-Microsoft Excel
+-Excel formulas and functions
+-Excel Tables
+-Data visualization
+
+
+PROJECT PURPOSE:
+
+This project was independently developed as a practical learning exercise to strengthen inventory management knowledge, improve Excel proficiency, and explore workflows commonly used in optical distribution operations.
+
+It demonstrates the application of spreadsheet tools to product data management, inventory accuracy, shipment verification, vendor returns, and credit reconciliation.
+
+DISCLAIMER:
+
+This is an educational portfolio project using fictional sample data. It is not affiliated with or representative of the actual inventory systems, procedures, vendors, or operations of any optical company.
