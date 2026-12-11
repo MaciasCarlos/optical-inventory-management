@@ -92,18 +92,18 @@ DISCLAIMER:
 This is an educational portfolio project using fictional sample data. It is not affiliated with or representative of the actual inventory systems, procedures, vendors, or operations of any optical company.
 
 Dashboard: <br/>
-  ![Dashboard](<img width="1920" height="1080" alt="dashboard" src="https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c" />)
+  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
   <br/>
   <br/>
   Frame Inventory: <br/>
-  ![Frame Inventory](<img width="1920" height="1080" alt="frame-inventory" src="https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885" />)
+  ![Frame Inventory](https://github.com/user-attachments/assets/2a666736-94f8-48e7-b4dc-bc1734c37885)
   <br/>
   <br/>
   Receiving Logs: <br/>
-  ![Receiving Logs](<img width="1920" height="1080" alt="receiving-log" src="https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd" />)
+  ![Receiving Logs](https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd)
   <br/>
   <br/>
   Credit Reconciliation: <br/>
-  ![Credit Reconciliation](<img width="1920" height="1080" alt="credit-reconciliation" src="https://github.com/user-attachments/assets/f8bec3e6-b53f-4063-a668-41b3f599ad21" />)
+  ![Credit Reconciliation](https://github.com/user-attachments/assets/f8bec3e6-b53f-4063-a668-41b3f599ad21)
   <br/>
   <br/>
