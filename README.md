@@ -44,23 +44,43 @@ Dashboard: <br/>
 - Automatic discrepancy calculations</br>
 - Receiving status tracking</br>
 
+ Receiving Logs: <br/>
+  ![Receiving Logs](https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd)
+  <br/>
+  <br/>
+
 4. <b>DEFECTIVE MERCHANDISE TRACKING</br>
 - Defect identification and documentation</br>
 - Product and quantity tracking</br>
 - Return eligibility records</br>
 - Return status monitoring</br>
 
+  Defective Frames: <br/>
+  ![Defective Frames](https://github.com/user-attachments/assets/83715f1b-30b3-41c3-8a50-262c56bbc363)
+  <br/>
+  <br/>
+  
 5. <b>VENDOR RETURN MANAGEMENT</br>
 - Return identification and documentation</br>
 - Vendor authorization tracking</br>
 - Shipment and tracking information</br>
 - Return status monitoring</br>
 
+  Vendor Returns: <br/>
+  ![Vendor Returns](https://github.com/user-attachments/assets/b6032579-4106-439a-98dd-5200bac20dd3)
+  <br/>
+  <br/>
+
 6. <b>VENDOR CREDIT RECONCILIATION</br>
 - Expected vendor credit calculations</br>
 - Actual credit documentation</br>
 - Credit discrepancy calculations</br>
 - Outstanding credit identification</br>
+
+  Credit Reconciliation: <br/>
+  ![Credit Reconciliation](https://github.com/user-attachments/assets/f8bec3e6-b53f-4063-a668-41b3f599ad21)
+  <br/>
+  <br/>
 
 <h2>Excel Skills Demonstrated</h2>
 
@@ -107,19 +127,5 @@ This is an educational portfolio project using fictional sample data. It is not 
 
 
  
-  Receiving Logs: <br/>
-  ![Receiving Logs](https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd)
-  <br/>
-  <br/>
-  Defective Frames: <br/>
-  ![Defective Frames](https://github.com/user-attachments/assets/83715f1b-30b3-41c3-8a50-262c56bbc363)
-  <br/>
-  <br/>
-  Vendor Returns: <br/>
-  ![Vendor Returns](https://github.com/user-attachments/assets/b6032579-4106-439a-98dd-5200bac20dd3)
-  <br/>
-  <br/>
-  Credit Reconciliation: <br/>
-  ![Credit Reconciliation](https://github.com/user-attachments/assets/f8bec3e6-b53f-4063-a668-41b3f599ad21)
-  <br/>
-  <br/>
+ 
+
