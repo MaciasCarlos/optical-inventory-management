@@ -21,7 +21,7 @@ All products, vendors, prices, and transactions included in this project are fic
 - Outstanding vendor credits</br>
 
 Dashboard: <br/>
-  ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
+  ![Dashboard](https://github.com/user-attachments/assets/a8a09e27-fd4b-413b-aa9c-2385e56d34bd)
   <br/>
   <br/>
 
