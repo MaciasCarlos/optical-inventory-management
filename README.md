@@ -103,6 +103,14 @@ Dashboard: <br/>
   ![Receiving Logs](https://github.com/user-attachments/assets/28056a28-a564-4035-9714-ddb61b42f1dd)
   <br/>
   <br/>
+  Defective Frames: <br/>
+  ![Defective Frames](https://github.com/user-attachments/assets/83715f1b-30b3-41c3-8a50-262c56bbc363)
+  <br/>
+  <br/>
+  Vendor Returns: <br/>
+  ![Vendor Returns](https://github.com/user-attachments/assets/b6032579-4106-439a-98dd-5200bac20dd3)
+  <br/>
+  <br/>
   Credit Reconciliation: <br/>
   ![Credit Reconciliation](https://github.com/user-attachments/assets/f8bec3e6-b53f-4063-a668-41b3f599ad21)
   <br/>
