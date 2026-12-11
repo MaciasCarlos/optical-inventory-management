@@ -1,14 +1,16 @@
-Optical Inventory Management System
+<h1>Optical Inventory Management System</h1>
+
+<h2>Description</h2>
 
 An independent Microsoft Excel portfolio project demonstrating optical inventory tracking, shipment verification, defective merchandise documentation, vendor returns, and credit reconciliation.
 
-Project Overview
+<h2>Project Overview</h2>
 
 This project simulates inventory operations within an optical distribution center. It was developed to practice inventory management concepts and demonstrate practical Microsoft Excel skills relevant to optical inventory operations.
 
 All products, vendors, prices, and transactions included in this project are fictional.
 
-PROJECT FEATURES:
+<h2>Project Features</h2>
 
 1. INVENTORY DASHBOARD
 -Total frame inventory.
@@ -50,7 +52,7 @@ PROJECT FEATURES:
 -Credit discrepancy calculations.
 -Outstanding credit identification.
 
-EXCEL SKILLS DEMONSTRATED:
+<h2>Excel Skills Demonstrated</h2>
 
 -Excel Tables and structured references.
 -SUM and COUNTIF functions.
@@ -62,7 +64,7 @@ EXCEL SKILLS DEMONSTRATED:
 -Dashboard creation and chart visualization.
 -Data organization and recordkeeping.
 
-WORKBOOK STRUCTURE
+<h2>Workbook Structure</h2>
 
 The Excel workbook contains six worksheets:
 
@@ -73,7 +75,7 @@ The Excel workbook contains six worksheets:
 5. Vendor Returns
 6. Credit Reconciliation
 
-TECHNOLOGIES USED:
+<h2>Technologies Used:</h2>
 
 -Microsoft Excel
 -Excel formulas and functions
@@ -81,15 +83,17 @@ TECHNOLOGIES USED:
 -Data visualization
 
 
-PROJECT PURPOSE:
+<h2>Project Purpose:</h2>
 
 This project was independently developed as a practical learning exercise to strengthen inventory management knowledge, improve Excel proficiency, and explore workflows commonly used in optical distribution operations.
 
 It demonstrates the application of spreadsheet tools to product data management, inventory accuracy, shipment verification, vendor returns, and credit reconciliation.
 
-DISCLAIMER:
+<h2>Disclaimer:</h2>
 
 This is an educational portfolio project using fictional sample data. It is not affiliated with or representative of the actual inventory systems, procedures, vendors, or operations of any optical company.
+
+<h2>Screenshots:</h2>
 
 Dashboard: <br/>
   ![Dashboard](https://github.com/user-attachments/assets/f3fdd62a-e32e-4061-95db-ff972137c08c)
